@@ -1,0 +1,55 @@
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    max-width:350px;
+}
+
+.feature-container{
+    grid-template-columns:1fr;
+}
+
+.pricing-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.contact{
+    padding:20px;
+}
+
+}
+
+@media(min-width:769px){
+#menuBtn{
+display:none;
+}
+}
+
+@media(max-width:768px){
+
+    .hamburger{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:80px;
+        right:20px;
+        background:#4f46e5;
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+}
