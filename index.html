@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                TaskFlow
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button id="darkModeBtn">
+                🌙
+            </button>
+
+            <div id="menuBtn">
+                ☰
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Manage Your Team Better</h1>
+
+            <p>
+                TaskFlow helps teams collaborate,
+                organize and complete projects.
+            </p>
+
+            <button class="btn">Get Started</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://picsum.photos/400/300"
+            alt="TaskFlow Dashboard">
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>Features</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>📋 Task Management</h3>
+                <p>Manage daily tasks.</p>
+            </div>
+
+            <div class="card">
+                <h3>📊 Analytics</h3>
+                <p>View reports.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔔 Notifications</h3>
+                <p>Get alerts.</p>
+            </div>
+
+            <div class="card">
+                 <h3>☁️ Cloud Storage</h3>
+                <p>Store files safely.</p>
+            </div>
+
+            <div class="card">
+                <h3>📅 Calendar</h3>
+                <p>Track schedules.</p>
+            </div>
+
+            <div class="card">
+                <h3>💬 Team Chat</h3>
+                <p>Communicate easily.</p>
+            </div>
+
+            
+
+        </div>
+
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+
+    <h2>Pricing Plans</h2>
+
+        <div class="pricing-container">
+
+            <div class="price-card">
+                <h3>Starter</h3>
+                <h1>$10</h1>
+                <p>Basic Features</p>
+            </div>
+
+            <div class="price-card recommended">
+                <h3>Professional</h3>
+                <h1>$20</h1>
+                <p>Most Popular</p>
+            </div>
+
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <h1>$50</h1>
+                <p>Advanced Features</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Name">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email">
+
+            <textarea
+                type="message"
+                id="message"
+                placeholder="Message">
+            </textarea>
+
+            <button type="submit">
+                Submit
+            </button>
+
+        </form>
+
+        <p id="error"></p>
+
+    </section>
+
+    <section id="blogs">
+        <h2>Latest Blogs</h2>
+        <div id="posts"></div>
+    </section>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
